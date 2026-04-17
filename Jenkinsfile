@@ -6,7 +6,7 @@ pipeline {
       stage('Clone repo') {
         steps {
           git branch: 'main',
-             url: ''
+             url: 'https://github.com/moreajay/FastAPI.git'
            }
        }
 
