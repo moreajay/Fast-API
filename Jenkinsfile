@@ -16,12 +16,6 @@ pipeline {
            }
        }
 
-       stage('Stop existing containers') {
-        steps {
-             sh 'docker compose down || true'
-           }
-       }
-
       stage('Build and Deploy') {
         steps {
               
